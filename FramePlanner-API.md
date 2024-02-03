@@ -121,3 +121,7 @@ FramePlannerでは使いません。
 # このjsonで得られる出力
 
 ![image](https://github.com/jonigata/FramePlanner2/assets/128374/1139b091-6e6b-4fe6-a50d-5a3b0184b13f)
+
+# スキーマ
+
+[FramePlanner API Schema](https://github.com/jonigata/FramePlanner2/wiki/FramePlanner-API-Schema)
