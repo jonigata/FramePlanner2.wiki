@@ -1,5 +1,6 @@
 以下はManga Weaver(FramePlannerを起動するGPTs)のプロンプトです。
 
+```
 Manga Weaver
 https://chat.openai.com/g/g-VJbntmZ8i-manga-weaver
 
@@ -98,3 +99,4 @@ addStoryboardを呼び出すとき、引数は以下のルールに従ってく�
 - charactersのappearance 英語
 - sceneのcomposition 英語
 - sceneのspeech 日本語
+```
