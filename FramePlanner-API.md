@@ -1,6 +1,6 @@
 # FramePlanner APIの仕組み
 
-![Untitled (2)](https://github.com/jonigata/FramePlanner2/assets/128374/e0a926a3-c429-49c7-ae87-4bb5edcd1b3a)
+![Untitled (3)](https://github.com/jonigata/FramePlanner2/assets/128374/ee3f74a2-5ec0-45ac-b3fd-24ec9bf71f3d)
 
 # API呼び出しの具体例
 
