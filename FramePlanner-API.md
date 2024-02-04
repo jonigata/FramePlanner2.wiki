@@ -10,7 +10,7 @@
 https://us-central1-frameplanner-e5569.cloudfunctions.net/addStoryboard
 ```
 
-にPOSTします。文書IDが返されますので、そのIDがを使って
+にPOSTします。文書IDが返されますので、そのIDを使って
 
 ```url
 https://frameplanner-e5569.web.app/?build=id
