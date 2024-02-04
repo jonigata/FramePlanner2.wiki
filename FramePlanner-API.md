@@ -142,4 +142,6 @@ FramePlannerでは使いません。
 
 # スキーマ
 
+ChatGPTsのActionにそのまま使えます。
+
 [FramePlanner API Schema](https://github.com/jonigata/FramePlanner2/wiki/FramePlanner-API-Schema)
