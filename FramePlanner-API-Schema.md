@@ -1,6 +1,6 @@
 # API呼び出し時のスキーマ
 
-GPTsからFramePlanner APIを呼び出すときは、このスキーマを使います(GPTsのActionからコピペしたものです￥）。
+GPTsからFramePlanner APIを呼び出すときは、このスキーマを使います(GPTsのActionからコピペしたものです）。
 
 ```json
 {
