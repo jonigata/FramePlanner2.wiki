@@ -2,8 +2,6 @@
 
 ![Untitled (3)](https://github.com/jonigata/FramePlanner2/assets/128374/ee3f74a2-5ec0-45ac-b3fd-24ec9bf71f3d)
 
-# API呼び出しの具体例
-
 以下のようなjsonをbodyにして、
 
 ```url
@@ -17,6 +15,8 @@ https://frameplanner-e5569.web.app/?build=id
 ```
 
 にアクセスすればその文書を編集できます。
+
+# API呼び出しの具体例
 
 ```json
 {
