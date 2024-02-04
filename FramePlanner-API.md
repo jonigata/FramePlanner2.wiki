@@ -2,7 +2,7 @@
 
 ![Untitled (3)](https://github.com/jonigata/FramePlanner2/assets/128374/ee3f74a2-5ec0-45ac-b3fd-24ec9bf71f3d)
 
-以下のようなjsonをbodyにして、
+次項のようなjsonをbodyにして、
 
 ```url
 https://us-central1-frameplanner-e5569.cloudfunctions.net/addStoryboard
